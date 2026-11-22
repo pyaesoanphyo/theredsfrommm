@@ -39,14 +39,14 @@ function ArticlePage() {
   const a = data.find((x) => x.id === id)!;
   return (
     <article>
-      <header className="hero-glow stripe text-primary-foreground">
+      <header className="hero-glow stripe text-primary">
         <div className="mx-auto max-w-3xl px-4 py-14">
           <Link to="/articles" className="text-sm font-bold opacity-80">← Articles</Link>
           <div className="mt-4 flex flex-wrap gap-2">
-            {a.labels.map((l) => <span key={l} className="rounded bg-primary px-2 py-0.5 text-xs font-bold">{l}</span>)}
+            {a.labels.map((l) => <span key={l} className="rounded bg-primary px-2 py-0.5 text-xs font-bold text-primary-foreground">{l}</span>)}
           </div>
           <h1 className="mt-3 text-3xl md:text-5xl">{a.title}</h1>
-          <p className="mt-3 text-sm opacity-75">{a.date}</p>
+          <p className="mt-3 text-sm text-muted-foreground">{a.date}</p>
         </div>
       </header>
       <div className="mx-auto max-w-3xl px-4 py-10 text-lg">

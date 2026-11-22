@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import banner from "@/assets/ebook-banner.png.asset.json";
+import logo from "@/assets/logo.png.asset.json";
 import { PageHero } from "@/components/SiteLayout";
 
 export const Route = createFileRoute("/products")({
@@ -32,13 +33,20 @@ function Products() {
             </p>
           </div>
         </article>
-        <article className="hero-glow stripe rounded p-8 text-primary-foreground md:p-12">
-          <span className="text-xs font-bold uppercase tracking-widest opacity-80">Fictional Football Universe Game</span>
-          <h2 className="mt-2 text-3xl md:text-4xl">We Play Haramball</h2>
-          <div className="mt-4 max-w-3xl space-y-4 opacity-90">
+        <article className="grid items-center gap-8 md:grid-cols-2">
+          <div className="hero-glow stripe flex aspect-video flex-col items-center justify-center rounded border shadow">
+            <img src={logo.url} alt="" className="h-28 w-28 object-contain" />
+            <p className="mt-3 font-display text-3xl uppercase text-primary">We Play Haramball</p>
+            <p className="text-sm font-semibold text-foreground">Football Universe Game</p>
+          </div>
+          <div>
+          <span className="text-xs font-bold uppercase tracking-widest text-primary">Fictional Football Universe Game</span>
+          <h2 className="mt-2 text-3xl">We Play Haramball Game</h2>
+          <div className="mt-4 space-y-4">
             <p>We Play Haramball ကတော့ The Reds from Anfield က ဖန်တီးထားတဲ့ Fictional Football Universe Game တစ်ခုဖြစ်ပါတယ်။ ဒီဂိမ်းမှာ မြန်မာဘောလုံးလောကက ပရိသတ်တွေအကြား ရင်းနှီးတဲ့ အသုံးအနှုန်းတွေနဲ့ fictional ဘောလုံးအသင်း တွေ၊ ကစားသမားတွေ၊ နည်းပြတွေ၊ လိဂ်တွေ၊ ပြိုင်ပွဲတွေနဲ့ ဘောလုံးကွင်းတွေ ပါဝင်ပါတယ်။ အသင်းတစ်သင်းချင်းစီမှာ ကိုယ်ပိုင်သမိုင်းကြောင်းနဲ့ Identity ရှိသလို ကစားသမားတိုင်းမှာလည်း ကိုယ်ပိုင် Background Story၊ Personality နဲ့ Career Journey တွေ ရှိပါတယ်။</p>
             <p>ဘောလုံးပွဲတွေ ကစားရုံတင်မကဘဲ Club Management၊ Player Transfers၊ Team Rivalries၊ Player Development နဲ့ Character Storylines တွေကိုပါ ထည့်သွင်းထားပါတယ်။ ဒါကြောင့် We Play Haramball ရဲ့ ကမ္ဘာမှာ အသင်းတွေနဲ့ ကစားသမားတွေရဲ့ ဇာတ်လမ်းတွေဟာ တစ်ခုနဲ့တစ်ခု ဆက်စပ်နေပါတယ်။</p>
             <p>အတိုချုပ်ပြောရရင် We Play Haramball က ဘောလုံးအားကစားနဲ့ စိတ်ကူးယဉ်ဇာတ်လမ်းတွေကို ပေါင်းစပ်ထားတဲ့ ကိုယ်ပိုင် Football Universe Game တစ်ခုပါ။</p>
+          </div>
           </div>
         </article>
       </section>
