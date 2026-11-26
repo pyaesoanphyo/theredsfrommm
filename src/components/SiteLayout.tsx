@@ -69,7 +69,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-primary-foreground/10">
-        <p className="mx-auto max-w-6xl px-4 py-5 text-xs opacity-60">© {new Date().getFullYear()} The Reds From Anfield · You'll Never Walk Alone</p>
+        <p className="mx-auto max-w-6xl px-4 py-5 text-xs opacity-60">© {new Date().getFullYear()} The Reds From Anfield</p>
       </div>
     </footer>
   );
