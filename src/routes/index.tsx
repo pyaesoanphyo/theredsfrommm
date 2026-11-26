@@ -18,6 +18,12 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const channels = [
+  { label: "Email", value: "themmanfield@gmail.com", href: "mailto:themmanfield@gmail.com" },
+  { label: "Facebook", value: "facebook.com/mmanfields", href: "https://www.facebook.com/mmanfields/" },
+  { label: "Telegram", value: "@theredsmm", href: "https://t.me/theredsmm" },
+];
+
 function Index() {
   const { data } = useQuery(articlesQuery);
   const latest = (data ?? []).slice(0, 3);
@@ -72,9 +78,42 @@ function Index() {
         </Link>
       </section>
 
-      <section className="mx-auto max-w-3xl px-4 py-20">
-        <h2 className="mb-6 text-3xl uppercase text-primary">Contact Us</h2>
-        <ContactForm />
+      <section id="contact" className="border-t bg-secondary">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 md:grid-cols-[1fr_1.1fr] md:items-start">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.35em] text-primary">Contact</p>
+            <h2 className="mt-3 text-3xl uppercase text-primary md:text-5xl">
+              Got a Story,<br />a Tip, or a Question?
+            </h2>
+            <p className="mt-5 max-w-md text-lg">
+              စာတစ်လွှား ရေးပို့နိုင်ပါတယ် — ဆောင်းပါးတောင်းဆိုချက်၊ မေးခွန်း၊ ပရိသတ်အမြင်၊
+              သတင်း-tip တွေအထိ။
+            </p>
+            <p className="mt-2 max-w-md text-sm text-muted-foreground">
+              Tell us what you'd like to read next, report a news tip, or ask about our products.
+              We read every message.
+            </p>
+            <ul className="mt-8 space-y-3">
+              {channels.map((c) => (
+                <li key={c.label}>
+                  <a
+                    href={c.href}
+                    target={c.href.startsWith("mailto:") ? undefined : "_blank"}
+                    rel="noreferrer"
+                    className="group flex items-center gap-4 rounded border bg-card px-5 py-4 transition-shadow hover:shadow-lg"
+                  >
+                    <span className="font-display text-sm uppercase tracking-widest text-primary">{c.label}</span>
+                    <span className="break-all font-semibold group-hover:text-primary">{c.value}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="mb-4 text-xl uppercase text-primary">Send us a message</h3>
+            <ContactForm />
+          </div>
+        </div>
       </section>
     </>
   );
