@@ -4,6 +4,7 @@ import logo from "@/assets/logo.png.asset.json";
 import banner from "@/assets/ebook-banner.png.asset.json";
 import { articlesQuery } from "@/lib/articles.functions";
 import { ArticleCard } from "@/components/ArticleCard";
+import { ContactForm } from "@/components/ContactForm";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,6 +38,22 @@ function Index() {
         </div>
       </section>
 
+      <section className="bg-secondary">
+        <div className="mx-auto max-w-6xl px-4 py-20">
+          <p className="text-xs font-bold uppercase tracking-[0.35em] text-primary">About</p>
+          <h2 className="mt-3 text-3xl uppercase text-primary md:text-4xl">The Reds From Anfield</h2>
+          <p className="mt-5 max-w-3xl text-lg">The Reds from Anfield ဟာဆိုရင်တော့ Liverpool အသင်းနဲ့ သက်ဆိုင်တဲ့ သတင်းတွေ ၊ ထင်မြင်ချက်ဆောင်းပါးတွေနဲ့ အခြားနိုင်ငံတကာ ဘောလုံးသတင်းတွေကို တင်ဆက်ပေးနေတဲ့ Media တစ်ခုပဲ ဖြစ်ပါတယ်။</p>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {["Liverpool Fan Atmosphere", "Sports Technology Media", "Gaming Store"].map((t, i) => (
+              <div key={t} className="rounded border-t-4 border-primary bg-card p-8 shadow-sm">
+                <p className="font-display text-4xl text-primary/30">0{i + 1}</p>
+                <h3 className="mt-3 text-xl uppercase text-primary">{t}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-4 py-20">
         <div className="mb-8 flex items-end justify-between">
           <h2 className="text-3xl uppercase">Latest Articles</h2>
@@ -53,6 +70,11 @@ function Index() {
         <Link to="/products" className="block overflow-hidden rounded border shadow-sm transition-shadow hover:shadow-xl">
           <img src={banner.url} alt="Game on the Wave ebook" className="w-full" />
         </Link>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 py-20">
+        <h2 className="mb-6 text-3xl uppercase text-primary">Contact Us</h2>
+        <ContactForm />
       </section>
     </>
   );

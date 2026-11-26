@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/SiteLayout";
+import { ContactForm } from "@/components/ContactForm";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -31,6 +32,7 @@ function Contact() {
           </a>
         ))}
       </section>
+      <section className="mx-auto max-w-3xl px-4 pb-20"><ContactForm /></section>
     </>
   );
 }
