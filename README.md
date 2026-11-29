@@ -1,6 +1,6 @@
 # Theredsfrommm
 
-google sheets နဲ့ ဘယ်လို connect လို့ရမလဲ
+
 
 This project was built with [Lovable](https://lovable.dev).
 
