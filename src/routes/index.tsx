@@ -4,7 +4,6 @@ import logo from "@/assets/logo.png.asset.json";
 import banner from "@/assets/ebook-banner.png.asset.json";
 import { articlesQuery } from "@/lib/articles.functions";
 import { ArticleCard } from "@/components/ArticleCard";
-import { ContactForm } from "@/components/ContactForm";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -79,7 +78,7 @@ function Index() {
       </section>
 
       <section id="contact" className="border-t bg-secondary">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 md:grid-cols-[1fr_1.1fr] md:items-start">
+        <div className="mx-auto max-w-3xl px-4 py-20">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.35em] text-primary">Contact</p>
             <h2 className="mt-3 text-3xl uppercase text-primary md:text-5xl">
@@ -108,10 +107,6 @@ function Index() {
                 </li>
               ))}
             </ul>
-          </div>
-          <div>
-            <h3 className="mb-4 text-xl uppercase text-primary">Send us a message</h3>
-            <ContactForm />
           </div>
         </div>
       </section>

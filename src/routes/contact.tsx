@@ -32,7 +32,10 @@ function Contact() {
           </a>
         ))}
       </section>
-      <section className="mx-auto max-w-3xl px-4 pb-20"><ContactForm /></section>
+      <section className="mx-auto max-w-3xl px-4 pb-20">
+        <h2 className="mb-4 text-xl uppercase text-primary">Send us a message</h2>
+        <ContactForm />
+      </section>
     </>
   );
 }
